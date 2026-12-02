@@ -1,0 +1,111 @@
+# Pune Real Estate Price Prediction Using Machine Learning
+
+## 1. Project Overview
+
+The Pune Real Estate Price Prediction project aims to estimate residential property prices based on different property features. The project uses machine learning techniques to understand the relationship between property characteristics and their selling prices.
+
+The model predicts property prices in lakhs using information such as locality, property type, area, bedrooms, bathrooms, property age, floor details, parking spaces, nearby metro and IT park distances, amenities, and furnishing status.
+
+## 2. Tools and Technologies Used
+
+- **Python:** Main programming language.
+- **Pandas:** Data loading and data manipulation.
+- **NumPy:** Numerical calculations.
+- **Matplotlib:** Data visualization.
+- **Seaborn:** Statistical visualization.
+- **Scikit-learn:** Data preprocessing, model building, and evaluation.
+- **Jupyter Notebook:** Project development environment.
+
+## 3. Data Cleaning and Preprocessing
+
+The dataset was loaded from an Excel file and examined to understand its structure and data quality.
+
+The following preprocessing activities were performed:
+
+- Checked missing values in the dataset.
+- Filled missing numerical values using the median.
+- Filled missing categorical values using the mode.
+- Removed duplicate records.
+- Checked unique values in categorical columns.
+- Separated input features and the target variable.
+- Applied One-Hot Encoding to categorical features.
+
+## 4. Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis was performed to understand the dataset and identify relationships between property features and prices.
+
+The analysis included:
+- Examining numerical and categorical columns.
+- Understanding property price distributions.
+- Exploring relationships between property features.
+- Checking correlations using a correlation matrix.
+- Creating visualizations to understand patterns in the data.
+
+## 5. Model Building
+
+A Linear Regression algorithm was selected to predict property prices.
+
+The dataset was divided into training and testing sets. A Scikit-learn Pipeline was created using:
+
+- ColumnTransformer
+- OneHotEncoder
+- LinearRegression
+
+The model was trained using the training dataset and used to predict prices for the test dataset.
+
+## 6. Model Evaluation
+
+The model was evaluated using four regression metrics.
+
+| Evaluation Metric | Result |
+|---|---:|
+| R² Score | 96.39% |
+| MAE | 8.07 Lakhs |
+| MSE | 104.34 |
+| RMSE | 10.21 Lakhs |
+
+The R² score indicates that the model explains approximately 96.39% of the variation in property prices on the test dataset. The MAE indicates an average absolute prediction error of approximately ₹8.07 lakhs.
+
+## 7. Actual vs Predicted Price Comparison
+
+The actual property prices were compared with the predicted prices using a comparison table and scatter plot.
+
+This helped evaluate how closely the model's predictions matched the actual property prices.
+
+## 8. New Property Price Prediction
+
+The trained model was also tested with a new property example having the following details:
+
+- Locality: Baner
+- Property Type: Apartment
+- Area: 1,500 sq. ft.
+- Bedrooms: 3
+- Bathrooms: 3
+- Property Age: 5 years
+- Floor: 8
+- Total Floors: 15
+- Parking Spaces: 1
+- Distance to Metro: 1.2 km
+- Distance to IT Park: 3 km
+- Amenities Count: 8
+- Furnishing Status: Semi-Furnished
+
+**Predicted Property Price: ₹248.58 Lakhs**
+
+## 9. Final Conclusion
+
+The Pune Real Estate Price Prediction project successfully demonstrates how machine learning can be used to estimate property prices based on important property characteristics.
+
+After performing data cleaning, exploratory data analysis, categorical encoding, and model training, the Linear Regression model achieved an R² score of 96.39% on the test dataset. The model recorded an MAE of approximately ₹8.07 lakhs and an RMSE of approximately ₹10.21 lakhs.
+
+The project also demonstrated how the trained model can predict the price of a new property using its features. This project provided practical experience in data preprocessing, data visualization, machine learning pipelines, and regression model evaluation.
+
+Overall, the project shows the potential of machine learning in real estate price estimation. However, predictions should be treated as estimates and may vary from actual market prices depending on market conditions and data quality.
+
+## 10. Future Improvements
+
+- Experiment with other regression algorithms such as Random Forest and Decision Tree.
+- Compare multiple models to identify the best-performing approach.
+- Use larger and more recent real estate datasets.
+- Perform hyperparameter tuning.
+- Develop a user-friendly web application for property price prediction.
